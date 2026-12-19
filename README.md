@@ -6,6 +6,12 @@ A web-based information retrieval system for university regulations, course cata
 
 A short demo video covering both the Student Portal and the Admin Panel is attached to this repository.
 
+
+
+https://github.com/user-attachments/assets/e1b409ad-71a6-430d-8215-1a6bf04d1e1a
+
+
+
 ## Main Features
 
 - **Document-Based Retrieval (No Free Generation):** Shows a clear summary of the result first, followed by the exact matching excerpts with file name, page or row number, and match score.
