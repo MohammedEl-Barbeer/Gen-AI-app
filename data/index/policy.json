@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "max_tokens_per_request": 1200,
+  "daily_token_limit": 50000,
+  "daily_cost_limit_usd": 2.0
+}

@@ -1,0 +1,252 @@
+:root {
+    --bg: #F2F2F2;
+    --surface: #FFFFFF;
+    --surface-alt: #FAF7F0;
+    --border: #D4D4D4;
+    --navy: #1A254E;
+    --gold: #C7A45C;
+    --bronze: #9A6E41;
+    --sand: #E8CB77;
+    --text: #1A254E;
+    --muted: #5C584F;
+
+    --bs-primary: #1A254E;
+    --bs-primary-rgb: 26, 37, 78;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top right, rgba(232, 203, 119, 0.22), transparent 42%), var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Header & Brand */
+.app-header {
+    background: linear-gradient(115deg, var(--navy) 0%, #243368 62%, var(--bronze) 100%);
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 6px 20px rgba(26, 37, 78, 0.16);
+}
+
+.brand-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(232, 203, 119, 0.18);
+    border: 1px solid var(--sand);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--sand);
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.navbar-brand:hover .brand-mark {
+    transform: translateY(-1px) scale(1.04);
+    background: rgba(232, 203, 119, 0.28);
+}
+
+/* Hero & Cards with subtle student-friendly motion */
+.hero-banner,
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(26, 37, 78, 0.06);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.hero-banner {
+    padding: 1.15rem 1.4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, var(--sand), var(--bronze));
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 26px rgba(26, 37, 78, 0.1);
+}
+
+.hero-graphic {
+    width: 72px;
+    height: 72px;
+    border-radius: 14px;
+    background: linear-gradient(145deg, var(--surface-alt), var(--bg));
+    border: 1px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bronze);
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.hero-banner:hover .hero-graphic {
+    transform: rotate(-2deg) scale(1.03);
+}
+
+.purpose-note {
+    background: var(--surface-alt);
+    border-right: 4px solid var(--gold);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.75rem 0.95rem;
+    font-size: 0.89rem;
+    color: var(--muted);
+}
+
+/* Segmented Mode Buttons (override Bootstrap completely) */
+.btn-group .btn,
+.btn-primary,
+.btn-primary.active,
+.btn-primary:active,
+.btn-primary:focus,
+.btn-outline-primary {
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--gold);
+    --bs-btn-color: var(--navy);
+    --bs-btn-hover-bg: var(--sand);
+    --bs-btn-hover-border-color: var(--bronze);
+    --bs-btn-hover-color: var(--navy);
+    --bs-btn-active-bg: var(--navy);
+    --bs-btn-active-border-color: var(--navy);
+    --bs-btn-active-color: #FFFFFF;
+    transition: all 0.2s ease;
+}
+
+.btn-primary,
+.btn-primary.active,
+.btn-group .btn-primary.active {
+    background-color: var(--navy) !important;
+    border-color: var(--navy) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover,
+.btn-group .btn-primary:hover {
+    background-color: var(--bronze) !important;
+    border-color: var(--bronze) !important;
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+    background-color: var(--surface) !important;
+    border-color: var(--gold) !important;
+    color: var(--navy) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--surface-alt) !important;
+    border-color: var(--bronze) !important;
+    color: var(--bronze) !important;
+}
+
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.22rem rgba(199, 164, 92, 0.25);
+}
+
+/* Result reveal animation */
+@keyframes cardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#resultCard:not(.d-none) {
+    animation: cardReveal 0.3s ease-out both;
+}
+
+.answer-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--navy);
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    line-height: 1.9;
+    unicode-bidi: plaintext;
+}
+
+.source-chip {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-right: 3px solid var(--bronze);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.source-chip:hover {
+    background: var(--surface-alt);
+    border-color: var(--gold);
+}
+
+.source-chip [dir="auto"] {
+    unicode-bidi: plaintext;
+}
+
+.score-pill {
+    background: var(--sand);
+    color: var(--navy);
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+    padding: 0.2rem 0.7rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+/* Admin Theme: Slate + Gold executive palette (distinct from Student portal) */
+body.admin-theme {
+    --bg: #E6E8EC;
+    --surface: #FFFFFF;
+    --surface-alt: #F4F5F7;
+    --border: #C5CBD4;
+    --navy: #1E242B;
+    --gold: #B68D40;
+    --bronze: #8A6728;
+    --sand: #E9D8A6;
+    --text: #1E242B;
+    --muted: #525B66;
+
+    background: radial-gradient(circle at top right, rgba(182, 141, 64, 0.16), transparent 45%), var(--bg);
+}
+
+body.admin-theme .app-header {
+    background: linear-gradient(115deg, #1E242B 0%, #2F3742 65%, #8A6728 100%);
+    border-bottom: 3px solid #B68D40;
+}
+
+body.admin-theme .hero-banner::after {
+    background: linear-gradient(180deg, #B68D40, #1E242B);
+}
+
+body.admin-theme .progress-bar {
+    background-color: #B68D40;
+}

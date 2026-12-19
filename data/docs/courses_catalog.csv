@@ -1,0 +1,4 @@
+code,name_ar,name_en,credits,prereq,department
+CS307,تفاعل الإنسان مع الحاسب,Human Computer Interaction,3,CS102,CS
+IS304,برمجة الويب المتقدمة,Advanced Web Programming,3,IS101,IS
+IT309,أمن الحاسبات والشبكات,Computer and Network Security,3,IT201,IT

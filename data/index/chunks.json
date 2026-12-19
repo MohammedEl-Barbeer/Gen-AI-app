@@ -1,0 +1,86 @@
+[
+  {
+    "source": "courses_catalog.csv",
+    "page": 1,
+    "chunk_id": "courses_catalog.csv:r1",
+    "text": "code | name_ar | name_en | credits | prereq | department",
+    "updated_at": "2026-12-19T11:37:19.779574+00:00"
+  },
+  {
+    "source": "courses_catalog.csv",
+    "page": 2,
+    "chunk_id": "courses_catalog.csv:r2",
+    "text": "CS307 | تفاعل الإنسان مع الحاسب | Human Computer Interaction | 3 | CS102 | CS",
+    "updated_at": "2026-12-19T11:37:19.779574+00:00"
+  },
+  {
+    "source": "courses_catalog.csv",
+    "page": 3,
+    "chunk_id": "courses_catalog.csv:r3",
+    "text": "IS304 | برمجة الويب المتقدمة | Advanced Web Programming | 3 | IS101 | IS",
+    "updated_at": "2026-12-19T11:37:19.779574+00:00"
+  },
+  {
+    "source": "courses_catalog.csv",
+    "page": 4,
+    "chunk_id": "courses_catalog.csv:r4",
+    "text": "IT309 | أمن الحاسبات والشبكات | Computer and Network Security | 3 | IT201 | IT",
+    "updated_at": "2026-12-19T11:37:19.779574+00:00"
+  },
+  {
+    "source": "faculty_regulations_guide.md",
+    "page": 1,
+    "chunk_id": "faculty_regulations_guide.md:p1:c1",
+    "text": "# دليل اللائحة الداخلية - كلية الحاسبات والمعلومات\n- الحد الأدنى للنجاح في المقرر: 60% مع تحقيق 30% على الأقل في الامتحان النهائي.\n- نسبة الحضور المطلوبة لدخول الامتحان النهائي: 75% من المحاضرات والتمارين.\n- إجمالي الساعات المعتمدة للتخرج: 142 ساعة معتمدة.\n- الأقسام العلمية الأساسية: علوم الحاسب (CS)،نظم المعلومات (IS)،تكنولوجيا المعلومات (IT).",
+    "updated_at": "2026-12-19T11:37:19.782161+00:00"
+  },
+  {
+    "source": "graduation_and_gpa_rules.txt",
+    "page": 1,
+    "chunk_id": "graduation_and_gpa_rules.txt:p1:c1",
+    "text": "قواعد الإنذار والمعدل التراكمي (CGPA):\nيحصل الطالب على إنذار أكاديمي إذا قل المعدل التراكمي عن 2.00 في فصل نظامي.\nيُسجل مشروع التخرج (GP401) بعد اجتياز 93 ساعة معتمدة.\nيُسجل التدريب الميداني (TR201) بعد اجتياز 71 ساعة معتمدة.",
+    "updated_at": "2026-12-19T11:37:19.783812+00:00"
+  },
+  {
+    "source": "special_programs.docx",
+    "page": 1,
+    "chunk_id": "special_programs.docx:c1",
+    "text": "ملخص البرامج النوعية - كلية الحاسبات والمعلومات\nتشمل البرامج النوعية: هندسة البرمجيات، المعلوماتية الطبية، الذكاء الاصطناعي، والشبكات والأمن السيبراني.",
+    "updated_at": "2026-12-19T11:37:19.784382+00:00"
+  },
+  {
+    "source": "study_levels.xlsx",
+    "page": 1,
+    "chunk_id": "study_levels.xlsx:s1:c1",
+    "text": "Sheet: Levels\nLevel | Name | Min_Credits | Max_Credits\n1 | Freshman | 0 | 29\n2 | Sophomore | 30 | 65\n3 | Junior | 66 | 98\n4 | Senior | 99 | 142",
+    "updated_at": "2026-12-19T11:37:20.283038+00:00"
+  },
+  {
+    "source": "Week06__Recapping_Module_1__MaharaTech_Courses.docx",
+    "page": 1,
+    "chunk_id": "Week06__Recapping_Module_1__MaharaTech_Courses.docx:c1",
+    "text": "Week06: Recapping Module 1: MaharaTech Courses\nAssignment: Smart University Assistant\nCase Study\nA university is facing a problem: students frequently ask the administration about exam schedules, course information, university regulations, registration procedures, and grades.\nThe administrative team spends a lot of time answering repeated questions and organizing student information.\nThe university decided to build a Smart University Assistant using Python and Generative AI to help students get answers quickly and help the administration analyze information.\nYour Mission\nBuild a simple AI-powered application that helps students and the univer",
+    "updated_at": "2026-12-19T11:37:21.313922+00:00"
+  },
+  {
+    "source": "Week06__Recapping_Module_1__MaharaTech_Courses.docx",
+    "page": 1,
+    "chunk_id": "Week06__Recapping_Module_1__MaharaTech_Courses.docx:c2",
+    "text": "e information.\nYour Mission\nBuild a simple AI-powered application that helps students and the university administration.\nWhat should your application do?\n1. Student Questions: Allow students to ask questions and receive answers from an AI model based on university information.\n2. Document Search: Read university documents (such as student guidelines and exam regulations) and use them to answer questions.\n3. Student Data Analysis: Read a CSV file containing fictional student marks, calculate averages, and assign grades.\n4. API Usage Tracking: Track the number of input and output tokens and estimate the cost of using the AI model.\n5. Simple AI",
+    "updated_at": "2026-12-19T11:37:21.313922+00:00"
+  },
+  {
+    "source": "Week06__Recapping_Module_1__MaharaTech_Courses.docx",
+    "page": 1,
+    "chunk_id": "Week06__Recapping_Module_1__MaharaTech_Courses.docx:c3",
+    "text": "ack the number of input and output tokens and estimate the cost of using the AI model.\n5. Simple AI Tool: Add at least one function that the assistant can use, such as calculating a student's average or checking whether a student passed.\nTechnical Requirements\nUse the concepts learned throughout the five weeks:\nPython basics: variables, conditions, loops, functions, lists, dictionaries, and file handling.\nChat Completion API and token/cost tracking.\nAI coding agents to help build and review your code.\nRAG or tool calling to make the application useful.\nFinal Deliverables\nWorking Python application.\nCSV file with fictional student data.\nSample",
+    "updated_at": "2026-12-19T11:37:21.313922+00:00"
+  },
+  {
+    "source": "Week06__Recapping_Module_1__MaharaTech_Courses.docx",
+    "page": 1,
+    "chunk_id": "Week06__Recapping_Module_1__MaharaTech_Courses.docx:c4",
+    "text": "useful.\nFinal Deliverables\nWorking Python application.\nCSV file with fictional student data.\nSample university documents.\nSource code and README on GitHub.\nShort documentation explaining the idea, architecture, and tools.\nSample questions and answers.\nTesting results and application limitations.\nImportant: Use fictional student data only. Never upload real student information or API keys to GitHub.",
+    "updated_at": "2026-12-19T11:37:21.313922+00:00"
+  }
+]
